@@ -78,8 +78,8 @@ python Main.py
 - Wersja Pythona: 26.0.1
 - Python interpreter: 3.14
 
-## 7. Wykorzystanie sztucznej inteligencji
+## 7. Pomoce - sztuczna inteligencja
 
-Podczas realizacji projektu wykorzystano narzędzia sztucznej inteligencji
+Podczas realizacji projektu wykorzystano narzędzia sztucznej inteligencji, np. Gemini
 jako wsparcie przy tworzeniu graficznego interfejsu użytkownika z 
 wykorzystaniem biblioteki Tkinter.
