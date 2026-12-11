@@ -64,7 +64,7 @@ python GUI.py
 
 ## 5. Testowanie struktur danych w terminalu
 
-Oprócz możliwości korzystania z aplikacji za pomocą interfejsu graficznego (GUI), 
+Oprócz możliwości korzystania z aplikacji za pomocą interfejsu graficznego, 
 projekt umożliwia również przetestowanie działania struktur danych bezpośrednio w terminalu.
 
 W tym celu należy uruchomić plik `Main.py` za pomocą polecenia:
