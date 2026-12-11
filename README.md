@@ -1,4 +1,4 @@
-# Struktury danych – Python
+# Struktury danych – Projekt
 
 ## 1. Opis projektu
 
